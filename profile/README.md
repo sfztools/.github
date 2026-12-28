@@ -16,7 +16,7 @@ excluding fork / support / archived repositories.
 
 - [prelude.lv2]: Simple wavetable-based church organ as an LV2 plugin
                  with a very reduced set of parameters.
-- [sfizz-ui]:    SFZ based sampler, providing AU / LV2 / PD / VST3 plugins
+- [sfizz-plugins]: SFZ based sampler, providing AU / LV2 / PD / VST3 plugins
                  using the sfizz library
 - [toccata.lv2]: A reasonable LV2 church organ (WIP)
 
@@ -47,11 +47,11 @@ excluding fork / support / archived repositories.
 [Notepad++]:          https://github.com/sfztools/syntax-highlighting-notepad-plus-plus/
 [prelude.lv2]:        https://github.com/sfztools/prelude.lv2/
 [sfizz]:              https://github.com/sfztools/sfizz/
-[sfizz-ui]:           https://github.com/sfztools/sfizz-ui/
-[sfizz-wiki]:         https://sfz.tools/sfizz-wiki/
+[sfizz-plugins]:      https://github.com/sfztools/sfizz-plugins/
+[sfizz-wiki]:         https://sfztools.github.io/sfizz-wiki/
 [sfz-flat]:           https://github.com/sfztools/sfz-flat/
 [sfz-opcode-checker]: https://github.com/sfztools/sfz-opcode-checker/
-[sfztools.github.io]: https://sfz.tools/
+[sfztools.github.io]: https://sfztools.github.io/
 [Sublime Text]:       https://github.com/sfztools/syntax-highlighting-sublime-text/
 [toccata.lv2]:        https://github.com/sfztools/toccata.lv2/
 [Vim]:                https://github.com/sfztools/sfz.vim/
