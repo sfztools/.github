@@ -10,14 +10,16 @@ excluding fork / support / archived repositories.
 
 ## Libraries
 
-- [sfizz]: SFZ parser and synth c++ library, providing a JACK standalone client
+- [sfizz]:          SFZ parser and synth library with a C API, a JACK client
+                    and command line programs
+- [sfizz-webaudio]: Plays SFZ instruments in web pages, using the sfizz library
 
 ## Plugins
 
 - [prelude.lv2]: Simple wavetable-based church organ as an LV2 plugin
                  with a very reduced set of parameters.
-- [sfizz-plugins]: SFZ based sampler, providing AU / LV2 / PD / VST3 plugins
-                 using the sfizz library
+- [sfizz-plugins]: SFZ based sampler, providing AU / CLAP / LV2 / PD / VST3 plugins
+                 and a standalone application, using the sfizz library
 - [toccata.lv2]: A reasonable LV2 church organ (WIP)
 
 ## SFZ syntax highlighting for text editors
@@ -48,6 +50,7 @@ excluding fork / support / archived repositories.
 [prelude.lv2]:        https://github.com/sfztools/prelude.lv2/
 [sfizz]:              https://github.com/sfztools/sfizz/
 [sfizz-plugins]:      https://github.com/sfztools/sfizz-plugins/
+[sfizz-webaudio]:     https://github.com/sfztools/sfizz-webaudio/
 [sfizz-wiki]:         https://sfztools.github.io/sfizz-wiki/
 [sfz-flat]:           https://github.com/sfztools/sfz-flat/
 [sfz-opcode-checker]: https://github.com/sfztools/sfz-opcode-checker/
